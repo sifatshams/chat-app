@@ -1,8 +1,9 @@
 {
   "name": "server",
   "version": "1.0.0",
+  "type": "module",
   "author": "Sifat Bin Anwar",
-  "main": "index.js",
+  "main": "server.js",
   "license": "MIT",
   "scripts": {
     "start": "node server.js",
