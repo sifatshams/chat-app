@@ -19,7 +19,7 @@ export const loginAndGenerateUserSig = async (userId, nickName = '') => {
     throw new Error('VITE_API_URL is not configured.');
   }
 
-  const response = await fetch(`${API_BASE_URL}/users/login`, {
+  const response = await fetch(`${API_BASE_URL}/api/users/login`, {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
@@ -46,7 +46,7 @@ export const searchUsers = async (query) => {
   }
 
   const response = await fetch(
-    `${API_BASE_URL}/users/search?q=${encodeURIComponent(searchQuery)}`,
+    `${API_BASE_URL}/api/users/search?q=${encodeURIComponent(searchQuery)}`,
   );
 
   return parseResponse(response);
