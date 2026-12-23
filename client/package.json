@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "author": "Sifat Bin Anwar",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -10,10 +11,20 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@base-ui/react": "^1.10.0",
     "@tailwindcss/vite": "^4.3.5",
+    "@tencentcloud/chat-uikit-engine-lite": "^1.0.7",
+    "@tencentcloud/chat-uikit-react": "^6.1.9",
+    "@tencentcloud/tui-core-lite": "^1.0.1",
+    "@tencentcloud/uikit-base-component-react": "^1.4.4",
+    "@trtc/calls-uikit-react": "^4.6.0",
+    "lucide-react": "^1.94.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "tailwindcss": "^4.3.5"
+    "react-icons": "^5.7.0",
+    "react-router-dom": "^7.18.8",
+    "tailwindcss": "^4.3.5",
+    "tuikit-atomicx-react": "6.3.9"
   },
   "devDependencies": {
     "@types/react": "^19.3.3",
