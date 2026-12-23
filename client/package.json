@@ -17,7 +17,6 @@
     "@tencentcloud/chat-uikit-react": "^6.1.9",
     "@tencentcloud/tui-core-lite": "^1.0.1",
     "@tencentcloud/uikit-base-component-react": "^1.4.4",
-    "@trtc/calls-uikit-react": "^4.6.0",
     "lucide-react": "^1.94.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
